@@ -1,5 +1,9 @@
 # AIM – AI Mentor for Experienced Professionals
-AIM (AI Mentor) is an AI-powered Mentor, Learning Buddy and Adoption Coach that is designed to help experienced professionals to build a strong foundation in Artificial Intelligence and confidently apply AI in their daily work. The application provides personalized explanations, workplace examples, quizzes, and feedback through an interactive Streamlit interface powered by Google's Gemini model. It is available for a demo at: https://freeload-confirm-gristle.ngrok-free.dev/ 
+AIM (AI Mentor) is an AI-powered Mentor, Learning Buddy and Adoption Coach that is designed to help experienced professionals to build a strong foundation in Artificial Intelligence and confidently apply AI in their daily work. The application provides personalized explanations, workplace examples, quizzes, and feedback through an interactive Streamlit interface powered by Google's Gemini model. 
+
+### Demo Links
+- AIM is available for a demo at: https://freeload-confirm-gristle.ngrok-free.dev/ 
+- Custom ChatGPT created using same prompt architecture available at: https://chatgpt.com/g/g-6a46b0838150819191f97379c015f088-aim 
 
 ### Target Audience
 Experienced professionals from any industry who want to use AI effectively in their daily work. This includes users who want to:
