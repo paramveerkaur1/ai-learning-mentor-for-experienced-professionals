@@ -156,3 +156,7 @@ MBA (Data Science & AI)
 ### License
 
 This project is intended for educational and academic purposes.
+
+You are welcome to use, modify, and build upon this project for learning and non-commercial purposes. If you use or adapt this work, please provide appropriate credit by acknowledging the original author and including a link to this repository.
+
+Commercial use or redistribution without prior permission is not permitted. 
